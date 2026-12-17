@@ -1,6 +1,6 @@
-# minervina/beta
+# minervina/Android-Dev
 
-Repository for beta Android builds and packaged app releases.
+Repository for Android app builds and packaged releases.
 
 ## Repository Structure
 
